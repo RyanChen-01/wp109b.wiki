@@ -115,5 +115,11 @@
 ```
 
 #html中盡量加入""
-better:<a href="https://www.w3schools.com/html/">Visit our HTML tutorial</a>
-worse:<a href=https://www.w3schools.com/html/>Visit our HTML tutorial</a>
+better:
+```html
+<a href="https://www.w3schools.com/html/">Visit our HTML tutorial</a>
+```
+worse:
+```html
+<a href=https://www.w3schools.com/html/>Visit our HTML tutorial</a>
+```
