@@ -76,3 +76,44 @@
 </body>
 </html>
 ```
+###樣式
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>The style Attribute</h2>
+<p>The style attribute is used to add styles to an element, such as color:</p>
+
+<p style="color:red;">This is a red paragraph.</p>
+
+</body>
+</html>
+```
+
+###語言
+```html
+<!DOCTYPE html>
+<html lang="en-US">
+<body>
+...
+</body>
+</html>
+```
+
+###標題屬性
+```html
+<html>
+<body>
+
+<h2 title="I'm a header">The title Attribute</h2>
+
+<p title="I'm a tooltip">Mouse over this paragraph, to display the title attribute as a tooltip.</p>
+
+</body>
+</html>
+```
+
+#html中盡量加入""
+better:<a href="https://www.w3schools.com/html/">Visit our HTML tutorial</a>
+worse:<a href=https://www.w3schools.com/html/>Visit our HTML tutorial</a>
