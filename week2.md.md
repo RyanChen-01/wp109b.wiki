@@ -126,7 +126,7 @@ worse:
 ```
 
 ##段落
-###分隔線(<hr>or<hr/>)
+###分隔線(hr or hr/)
 ```html
 <!DOCTYPE html>
 <html>
@@ -147,8 +147,8 @@ worse:
 </html>
 ```
 
-##換行(<br>&<pre>)
-###<br>
+##換行(br & pre)
+###br
 ```html
 <!DOCTYPE html>
 <html>
@@ -160,7 +160,7 @@ worse:
 </html>
 ```
 
-###<pre>
+###pre
 ```html
 <!DOCTYPE html>
 <html>
