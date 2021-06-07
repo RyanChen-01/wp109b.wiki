@@ -289,13 +289,87 @@ sup - 上標文字
 </pre>
 
 ##引用
-<pre>
-blockquote - 通常用於瀏覽器
-q - 簡短的引用
-abbr -  為瀏覽器、翻譯系統和搜索引擎提供有用的信息
-address - 文檔或文章的作者/所有者的聯繫信息
-cite - 作品的標題
-bdo - 覆蓋當前文本方向
+###blockquote - 通常用於瀏覽器
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<p>Browsers usually indent blockquote elements.</p>
+
+<blockquote cite="http://www.worldwildlife.org/who/index.html">
+For nearly 60 years, WWF has been protecting the future of nature. The world's leading conservation organization, WWF works in 100 countries and is supported by more than one million members in the United States and close to five million globally.
+</blockquote>
+
+</body>
+</html>
+
+```
+###q - 簡短的引用
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<p>Browsers usually insert quotation marks around the q element.</p>
+
+<p>WWF's goal is to: <q>Build a future where people live in harmony with nature.</q></p>
+
+</body>
+</html>
+
+```
+###abbr -  為瀏覽器、翻譯系統和搜索引擎提供有用的信息
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<p>The <abbr title="World Health Organization">WHO</abbr> was founded in 1948.</p>
+
+<p>Marking up abbreviations can give useful information to browsers, translation systems and search-engines.</p>
+
+</body>
+</html>
+```
+
+###address - 文檔或文章的作者/所有者的聯繫信息
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<p>The HTML address element defines contact information (author/owner) of a document or article.</p>
+
+<address>
+Written by John Doe.<br> 
+Visit us at:<br>
+Example.com<br>
+Box 564, Disneyland<br>
+USA
+</address>
+
+</body>
+</html>
+```
+
+###cite - 作品的標題
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<p>The HTML cite element defines the title of a work.</p>
+<p>Browsers usually display cite elements in italic.</p>
+
+<img src="img_the_scream.jpg" width="220" height="277" alt="The Scream">
+<p><cite>The Scream</cite> by Edvard Munch. Painted in 1893.</p>
+
+</body>
+</html>
+```
+
+###bdo - 覆蓋當前文本方向
 ```html
 <!DOCTYPE html>
 <html>
@@ -309,5 +383,6 @@ bdo - 覆蓋當前文本方向
 </html>
 ```
 
-</pre>
+
+
 
