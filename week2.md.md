@@ -148,6 +148,7 @@ worse:
 ```
 
 ##換行(br & pre)
+
 ###br
 ```html
 <!DOCTYPE html>
@@ -183,3 +184,41 @@ worse:
 ```
 
 ##style
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<p>I am normal</p>
+<p style="color:red;">I am red</p>
+<p style="color:blue;">I am blue</p>
+<p style="font-size:50px;">I am big</p>
+
+</body>
+</html>
+```
+###將頁面的背景顏色設置為粉藍色
+```html
+<!DOCTYPE html>
+<html>
+<body style="background-color:powderblue;">
+
+<h1>This is a heading</h1>
+<p>This is a paragraph.</p>
+
+</body>
+</html>
+```
+
+###為兩個不同的元素設置背景顏色
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1 style="background-color:powderblue;">This is a heading</h1>
+<p style="background-color:tomato;">This is a paragraph.</p>
+
+</body>
+</html>
+```
