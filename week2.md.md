@@ -1,8 +1,8 @@
-#第2周筆記
+# 第2周筆記
 
-##屬性
+## 屬性
 
-###超連結
+### 超連結
 ```html
 <!DOCTYPE html>
 <html>
@@ -19,7 +19,7 @@
 ```
 <hr/>
 
-###圖檔
+### 圖檔
 ```html
 <!DOCTYPE html>
 <html>
@@ -51,7 +51,7 @@
 ```
 <hr/>
 
-###不顯示圖檔就顯示文字
+### 不顯示圖檔就顯示文字
 ```html
 <!DOCTYPE html>
 <html>
@@ -79,7 +79,7 @@
 </html>
 ```
 
-###樣式
+### 樣式
 ```html
 <!DOCTYPE html>
 <html>
@@ -95,7 +95,7 @@
 ```
 <hr/>
 
-###語言
+### 語言
 ```html
 <!DOCTYPE html>
 <html lang="en-US">
@@ -106,7 +106,7 @@
 ```
 <hr/>
 
-###標題屬性
+### 標題屬性
 ```html
 <html>
 <body>
@@ -132,8 +132,8 @@ worse:
 ```
 
 
-##段落
-###分隔線(hr or hr/)
+## 段落
+### 分隔線(hr or hr/)
 ```html
 <!DOCTYPE html>
 <html>
@@ -155,9 +155,9 @@ worse:
 ```
 <hr/>
 
-##換行(br & pre)
+## 換行(br & pre)
 
-###br
+### br
 ```html
 <!DOCTYPE html>
 <html>
@@ -170,7 +170,7 @@ worse:
 ```
 <hr/>
 
-###pre
+### pre
 ```html
 <!DOCTYPE html>
 <html>
@@ -193,7 +193,7 @@ worse:
 ```
 <hr/>
 
-##style
+## style
 ```html
 <!DOCTYPE html>
 <html>
@@ -207,7 +207,7 @@ worse:
 </body>
 </html>
 ```
-###將頁面的背景顏色設置為粉藍色
+### 將頁面的背景顏色設置為粉藍色
 ```html
 <!DOCTYPE html>
 <html>
@@ -221,7 +221,7 @@ worse:
 ```
 <hr/>
 
-###為兩個不同的元素設置背景顏色
+### 為兩個不同的元素設置背景顏色
 ```html
 <!DOCTYPE html>
 <html>
@@ -235,7 +235,7 @@ worse:
 ```
 <hr/>
 
-###文字顏色
+### 文字顏色
 ```html
 <!DOCTYPE html>
 <html>
@@ -249,7 +249,7 @@ worse:
 ```
 <hr/>
 
-###字體
+### 字體
 ```html
 <!DOCTYPE html>
 <html>
@@ -261,7 +261,7 @@ worse:
 </body>
 </html>
 ```
-###字體大小
+### 字體大小
 ```html
 <!DOCTYPE html>
 <html>
@@ -275,7 +275,7 @@ worse:
 ```
 <hr/>
 
-###文本對齊(center，left，right)
+### 文本對齊(center，left，right)
 ```html
 <!DOCTYPE html>
 <html>
@@ -289,7 +289,7 @@ worse:
 ```
 <hr/>
 
-##格式
+## 格式
 <pre>
 b - 粗體
 strong - 重要文字
@@ -303,9 +303,9 @@ sub - 下標文字
 sup - 上標文字
 </pre>
 
-##引用
+## 引用
 
-###blockquote - 通常用於瀏覽器
+### blockquote - 通常用於瀏覽器
 ```html
 <!DOCTYPE html>
 <html>
@@ -322,7 +322,7 @@ For nearly 60 years, WWF has been protecting the future of nature. The world's l
 ```
 <hr/>
 
-###q - 簡短的引用
+### q - 簡短的引用
 ```html
 <!DOCTYPE html>
 <html>
@@ -334,9 +334,10 @@ For nearly 60 years, WWF has been protecting the future of nature. The world's l
 
 </body>
 </html>
-
 ```
-###abbr -  為瀏覽器、翻譯系統和搜索引擎提供有用的信息
+<hr/>
+
+### abbr -  為瀏覽器、翻譯系統和搜索引擎提供有用的信息
 ```html
 <!DOCTYPE html>
 <html>
@@ -351,7 +352,7 @@ For nearly 60 years, WWF has been protecting the future of nature. The world's l
 ```
 <hr/>
 
-###address - 文檔或文章的作者/所有者的聯繫信息
+### address - 文檔或文章的作者/所有者的聯繫信息
 ```html
 <!DOCTYPE html>
 <html>
@@ -372,7 +373,7 @@ USA
 ```
 <hr/>
 
-###cite - 作品的標題
+### cite - 作品的標題
 ```html
 <!DOCTYPE html>
 <html>
@@ -389,7 +390,7 @@ USA
 ```
 <hr/>
 
-###bdo - 覆蓋當前文本方向
+### bdo - 覆蓋當前文本方向
 ```html
 <!DOCTYPE html>
 <html>
@@ -404,8 +405,8 @@ USA
 ```
 
 
-##註釋(!)
-###注意:開始標記有 ! ，但結束標記沒有。<br>
+## 註釋(!)
+### 注意:開始標記有 ! ，但結束標記沒有。<br>
        瀏覽器不會顯示註釋，但它們可以幫助記錄您的 HTML 源代碼。<br>
 ```html
 <!DOCTYPE html>
@@ -434,9 +435,9 @@ USA
 </html>
 ```
 
-##顏色
+## 顏色
 
-###邊框顏色
+### 邊框顏色
 ```html
 <!DOCTYPE html>
 <html>
@@ -453,7 +454,7 @@ USA
 ```
 <hr/>
 
-###文字顏色
+### 文字顏色
 ```html
 <!DOCTYPE html>
 <html>
@@ -470,7 +471,7 @@ USA
 ```
 <hr/>
 
-###顏色値
+### 顏色値
 ```html
 <!DOCTYPE html>
 <html>
@@ -492,9 +493,9 @@ USA
 </html>
 ```
 
-##css
+## css
 
-###內聯 CSS
+### 內聯 CSS
 ```html
 <!DOCTYPE html>
 <html>
@@ -509,7 +510,7 @@ USA
 ```
 <hr/>
 
-###內部 CSS
+### 內部 CSS
 ```html
 <!DOCTYPE html>
 <html>
@@ -530,7 +531,7 @@ p    {color: red;}
 ```
 <hr/>
 
-###外部 CSS
+### 外部 CSS
 ```html
 <!DOCTYPE html>
 <html>
@@ -546,7 +547,7 @@ p    {color: red;}
 </html>
 ```
 
-####外部樣式表可以在任何文本編輯器中編寫。該文件不得包含任何 HTML 代碼，並且必須以 .css 擴展名保存。
+#### 外部樣式表可以在任何文本編輯器中編寫。該文件不得包含任何 HTML 代碼，並且必須以 .css 擴展名保存。
 ```html
 body {
   background-color: powderblue;
@@ -560,7 +561,7 @@ p {
 ```
 <hr/>
 
-###CSS 顏色、字體和大小
+### CSS 顏色、字體和大小
 ```html
 <!DOCTYPE html>
 <html>
@@ -663,9 +664,9 @@ p {
 ```
 <hr/>
 
-###鏈接到外部 CSS
+### 鏈接到外部 CSS
 
-####使用完整 URL 鏈接到樣式表
+#### 使用完整 URL 鏈接到樣式表
 ```html
 <!DOCTYPE html>
 <html>
@@ -682,7 +683,7 @@ p {
 ```
 <hr/>
 
-####鏈接到位於當前網站上 html 文件夾中的樣式表
+#### 鏈接到位於當前網站上 html 文件夾中的樣式表
 ```html
 <!DOCTYPE html>
 <html>
