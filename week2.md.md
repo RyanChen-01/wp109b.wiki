@@ -432,7 +432,8 @@ USA
 </html>
 ```
 <hr/>
-###文字顏色(RBG,HEX,HSL)
+
+###文字顏色
 ```html
 <!DOCTYPE html>
 <html>
