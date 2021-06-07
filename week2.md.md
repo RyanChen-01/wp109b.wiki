@@ -288,3 +288,26 @@ sub - 下標文字
 sup - 上標文字
 </pre>
 
+##引用
+<pre>
+blockquote - 通常用於瀏覽器
+q - 簡短的引用
+abbr -  為瀏覽器、翻譯系統和搜索引擎提供有用的信息
+address - 文檔或文章的作者/所有者的聯繫信息
+cite - 作品的標題
+bdo - 覆蓋當前文本方向
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<p>If your browser supports bi-directional override (bdo), the next line will be written from right to left (rtl):</p>
+
+<bdo dir="rtl">This line will be written from right to left</bdo>
+
+</body>
+</html>
+```
+
+</pre>
+
