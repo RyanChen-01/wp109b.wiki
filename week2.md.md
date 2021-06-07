@@ -17,6 +17,7 @@
 </body>
 </html>
 ```
+<hr/>
 
 ###圖檔
 ```html
@@ -31,8 +32,8 @@
 
 </body>
 </html>
-
 ```
+<hr/>
 
 ```html
 <!DOCTYPE html>
@@ -48,6 +49,7 @@
 </html>
 
 ```
+<hr/>
 
 ###不顯示圖檔就顯示文字
 ```html
@@ -76,6 +78,7 @@
 </body>
 </html>
 ```
+
 ###樣式
 ```html
 <!DOCTYPE html>
@@ -90,6 +93,7 @@
 </body>
 </html>
 ```
+<hr/>
 
 ###語言
 ```html
@@ -100,6 +104,7 @@
 </body>
 </html>
 ```
+<hr/>
 
 ###標題屬性
 ```html
@@ -113,6 +118,7 @@
 </body>
 </html>
 ```
+<hr/>
 
 #html中盡量加入""
 
@@ -124,6 +130,7 @@ worse:
 ```html
 <a href=https://www.w3schools.com/html/>Visit our HTML tutorial</a>
 ```
+
 
 ##段落
 ###分隔線(hr or hr/)
@@ -146,6 +153,7 @@ worse:
 </body>
 </html>
 ```
+<hr/>
 
 ##換行(br & pre)
 
@@ -160,6 +168,7 @@ worse:
 </body>
 </html>
 ```
+<hr/>
 
 ###pre
 ```html
@@ -182,6 +191,7 @@ worse:
 </body>
 </html>
 ```
+<hr/>
 
 ##style
 ```html
@@ -209,6 +219,7 @@ worse:
 </body>
 </html>
 ```
+<hr/>
 
 ###為兩個不同的元素設置背景顏色
 ```html
@@ -222,6 +233,7 @@ worse:
 </body>
 </html>
 ```
+<hr/>
 
 ###文字顏色
 ```html
@@ -235,6 +247,7 @@ worse:
 </body>
 </html>
 ```
+<hr/>
 
 ###字體
 ```html
@@ -260,6 +273,7 @@ worse:
 </body>
 </html>
 ```
+<hr/>
 
 ###文本對齊(center，left，right)
 ```html
@@ -273,6 +287,7 @@ worse:
 </body>
 </html>
 ```
+<hr/>
 
 ##格式
 <pre>
@@ -305,6 +320,7 @@ For nearly 60 years, WWF has been protecting the future of nature. The world's l
 </body>
 </html>
 ```
+<hr/>
 
 ###q - 簡短的引用
 ```html
@@ -333,6 +349,7 @@ For nearly 60 years, WWF has been protecting the future of nature. The world's l
 </body>
 </html>
 ```
+<hr/>
 
 ###address - 文檔或文章的作者/所有者的聯繫信息
 ```html
@@ -353,6 +370,7 @@ USA
 </body>
 </html>
 ```
+<hr/>
 
 ###cite - 作品的標題
 ```html
@@ -369,6 +387,7 @@ USA
 </body>
 </html>
 ```
+<hr/>
 
 ###bdo - 覆蓋當前文本方向
 ```html
@@ -383,6 +402,7 @@ USA
 </body>
 </html>
 ```
+
 
 ##註釋(!)
 ###注意:開始標記有 ! ，但結束標記沒有。<br>
@@ -567,6 +587,9 @@ p  {
 </body>
 </html>
 ```
+<hr/>
+
+
 
 
 
