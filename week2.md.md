@@ -384,6 +384,36 @@ USA
 </html>
 ```
 
+##註釋(!)
+###注意:開始標記有 ! ，但結束標記沒有。<br>
+       瀏覽器不會顯示註釋，但它們可以幫助記錄您的 HTML 源代碼。<br>
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<!-- This is a comment -->
+<p>This is a paragraph.</p>
+<!-- Comments are not displayed in the browser -->
+
+</body>
+</html>
+```
+<hr/>
+
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<!-- Do not display this at the moment
+<img border="0" src="pic_trulli.jpg" alt="Trulli">
+-->
+
+</body>
+</html>
+```
+
 
 
 
