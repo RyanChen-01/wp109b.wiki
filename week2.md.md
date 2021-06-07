@@ -273,3 +273,16 @@ worse:
 </body>
 </html>
 ```
+
+##格式
+b - 粗體
+strong - 重要文字
+i - 斜體文字
+em - 強調文字
+mark - 標記文本
+small - 較小的文字
+del - 刪除的文字
+ins - 插入的文本
+sub - 下標文字
+sup - 上標文字
+
