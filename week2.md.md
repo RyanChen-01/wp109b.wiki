@@ -487,6 +487,7 @@ USA
 </body>
 </html>
 ```
+<hr/>
 
 ###內部 CSS
 ```html
@@ -507,6 +508,7 @@ p    {color: red;}
 </body>
 </html>
 ```
+<hr/>
 
 ###外部 CSS
 ```html
@@ -536,6 +538,7 @@ p {
   color: red;
 }
 ```
+<hr/>
 
 ###CSS 顏色、字體和大小
 ```html
