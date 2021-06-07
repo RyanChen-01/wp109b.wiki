@@ -524,6 +524,19 @@ p    {color: red;}
 </html>
 ```
 
+####外部樣式表可以在任何文本編輯器中編寫。該文件不得包含任何 HTML 代碼，並且必須以 .css 擴展名保存。
+```html
+body {
+  background-color: powderblue;
+}
+h1 {
+  color: blue;
+}
+p {
+  color: red;
+}
+```
+
 
 
 
