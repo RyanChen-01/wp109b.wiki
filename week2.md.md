@@ -235,3 +235,41 @@ worse:
 </body>
 </html>
 ```
+
+###字體
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1 style="font-family:verdana;">This is a heading</h1>
+<p style="font-family:courier;">This is a paragraph.</p>
+
+</body>
+</html>
+```
+###字體大小
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1 style="font-size:300%;">This is a heading</h1>
+<p style="font-size:160%;">This is a paragraph.</p>
+
+</body>
+</html>
+```
+
+###文本對齊(center，left，right)
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h1 style="text-align:center;">Centered Heading</h1>
+<p style="text-align:center;">Centered paragraph.</p>
+
+</body>
+</html>
+```
