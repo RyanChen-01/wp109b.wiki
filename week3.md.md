@@ -181,6 +181,7 @@ We are still in the div element.
 
 
 #### 背景透明度
+
 ##### opacity
 ```css
 <!DOCTYPE html>
@@ -298,6 +299,7 @@ div.third {
 ```
 
 ### 背景圖片
+
 #### 頁面的背景
 ```css
 <!DOCTYPE html>
@@ -342,6 +344,7 @@ p {
 ```
 
 ### 背景重複
+
 #### 水平重複(此為x，若為垂直重複用y)
 ```css
 <!DOCTYPE html>
@@ -363,6 +366,7 @@ body {
 </html>
 ```
 <hr/>
+
 #### 不重複
 ```css
 <!DOCTYPE html>
@@ -385,6 +389,7 @@ body {
 </html>
 ```
 <hr/>
+
 #### 背景位置
 ```html
 <!DOCTYPE html>
