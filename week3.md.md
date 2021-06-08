@@ -407,7 +407,9 @@ body {
 </body>
 </html>
 ```
+
 ### 背景附件
+
 #### 指定應固定背景圖像
 ```css
 <!DOCTYPE html>
@@ -455,6 +457,7 @@ body {
 </html>
 ```
 <hr/>
+
 #### 指定背景圖像應與頁面的其餘部分一起滾動
 ```css
 <!DOCTYPE html>
