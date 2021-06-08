@@ -716,7 +716,112 @@ p {
 </html>
 ```
 
+## 超連結
 
+### 基礎語法
+```html
+<!DOCTYPE html>
+<html lang="en-US">
+<body>
+
+<h2>Link Titles</h2>
+<p>The title attribute specifies extra information about an element. The information is most often shown as a tooltip text when the mouse moves over the element.</p>
+<a href="https://www.w3schools.com/html/" title="Go to W3Schools HTML section">Visit our HTML Tutorial</a>
+
+</body>
+</html>
+```
+<hr/>
+
+### 目標屬性
+#### 在新的瀏覽器窗口或選項卡中打開鏈接的文檔
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>The target Attribute</h2>
+
+<a href="https://www.w3schools.com/" target="_blank">Visit W3Schools!</a> 
+
+<p>If target="_blank", the link will open in a new browser window or tab.</p>
+
+</body>
+</html>
+```
+<hr/>
+
+### 絕對 URL 與相對 URL
+#### 上面的兩個示例都在屬性中使用了絕對 URL（完整的網址）href
+
+     本地鏈接（指向同一網站內頁面的鏈接）使用 相對 URL（不帶“https://www”部分）指定
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Absolute URLs</h2>
+<p><a href="https://www.w3.org/">W3C</a></p>
+<p><a href="https://www.google.com/">Google</a></p>
+
+<h2>Relative URLs</h2>
+<p><a href="html_images.asp">HTML Images</a></p>
+<p><a href="/css/default.asp">CSS Tutorial</a></p>
+
+</body>
+</html>
+```
+<hr/>
+
+### 用圖像作為鏈接
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Image as a Link</h2>
+
+<p>The image below is a link. Try to click on it.</p>
+
+<a href="default.asp"><img src="smiley.gif" alt="HTML tutorial" style="width:42px;height:42px;"></a>
+
+</body>
+</html>
+```
+<hr/>
+
+### 鏈接到電子郵件地址
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Link to an Email Address</h2>
+
+<p>To create a link that opens in the user's email program (to let them send a new email), use mailto: inside the href attribute:</p>
+
+<p><a href="mailto:someone@example.com">Send email</a></p>
+
+</body>
+</html>
+```
+<hr/>
+
+### 按鈕作為鏈接
+```html
+<!DOCTYPE html>
+<html>
+<body>
+
+<h2>Button as a Links</h2>
+
+<p>Click the button to go to the HTML tutorial.</p>
+
+<button onclick="document.location='default.asp'">HTML Tutorial</button>
+
+</body>
+</html>
+```
 
 
 
