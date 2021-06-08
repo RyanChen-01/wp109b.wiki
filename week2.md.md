@@ -822,7 +822,39 @@ p {
 </html>
 ```
 
+## 圖像
+### src屬性指定圖像的路徑 (URL)。
+#### 當網頁加載時；此時，瀏覽器從 Web 服務器獲取圖像並將其插入到頁面中。因此，請確保圖像實際上與網頁相關的位置相同，否則您的訪問者將獲得斷開的鏈接圖標。alt如果瀏覽器找不到圖像，則會顯示斷開的鏈接圖標和文本。
+```html
+<!DOCTYPE html>
+<html>
+<body>
 
+<h2>Alternative text</h2>
+
+<p>The alt attribute should reflect the image content, so users who cannot see the image gets an understanding of what the image contains:</p>
+
+<img src="img_chania.jpg" alt="Flowers in Chania" width="460" height="345">
+
+</body>
+</html>
+```
+<hr/>
+
+### alt 屬性
+#### 圖像提供替代文本，如果瀏覽器找不到圖像，它將顯示該alt 屬性的值
+``` html
+<!DOCTYPE html>
+<html>
+<body>
+
+<p>If a browser cannot find the image, it will display the alternate text:</p>
+
+<img src="wrongname.gif" alt="Flowers in Chania">
+
+</body>
+</html>
+```
 
 
 
