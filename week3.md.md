@@ -5,7 +5,7 @@
 ```
 
 ## CSS
-### 語法
+### 語法，h1{color: red;text-align: center;}
 ```css
 <!DOCTYPE html>
 <html>
