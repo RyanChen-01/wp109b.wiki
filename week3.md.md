@@ -178,8 +178,8 @@ We are still in the div element.
 <hr/>
 
 
-##### 背景透明度
-###### opacity
+#### 背景透明度
+##### opacity
 ```css
 <!DOCTYPE html>
 <html>
@@ -295,7 +295,71 @@ div.third {
 </html>
 ```
 
-###
+### 背景圖片
+#### 頁面的背景
+```css
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  background-image: url("paper.gif");
+}
+</style>
+</head>
+<body>
+
+<h1>Hello World!</h1>
+
+<p>This page has an image as the background!</p>
+
+</body>
+</html>
+```
+<hr/>
+
+#### 為特定元素設置背景
+```css
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+p {
+  background-image: url("paper.gif");
+}
+</style>
+</head>
+<body>
+
+<h1>Hello World!</h1>
+
+<p>This paragraph has an image as the background!</p>
+
+</body>
+</html>
+```
+
+### 背景重複
+#### 水平重複(此為x，若為垂直重複用y)
+```css
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  background-image: url("gradient_bg.png");
+  background-repeat: repeat-x;
+}
+</style>
+</head>
+<body>
+
+<h1>Hello World!</h1>
+<p>Here, a background image is repeated only horizontally!</p>
+
+</body>
+</html>
+```
 
 
 
