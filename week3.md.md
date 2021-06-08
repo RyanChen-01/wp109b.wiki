@@ -360,7 +360,149 @@ body {
 </body>
 </html>
 ```
+<hr/>
+#### 不重複
+```css
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+}
+</style>
+</head>
+<body>
 
+<h1>Hello World!</h1>
+<p>W3Schools background image example.</p>
+<p>The background image is only showing once, but it is disturbing the reader!</p>
+
+</body>
+</html>
+```
+<hr/>
+#### 背景位置
+```html
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+  background-position: right top;
+  margin-right: 200px;
+}
+</style>
+</head>
+<body>
+
+<h1>Hello World!</h1>
+<p>W3Schools background no-repeat, set position example.</p>
+<p>Now the background image is only shown once, and positioned away from the text.</p>
+<p>In this example we have also added a margin on the right side, so the background image will never disturb the text.</p>
+
+</body>
+</html>
+```
+### 背景附件
+#### 指定應固定背景圖像
+```css
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+  background-position: right top;
+  margin-right: 200px;
+  background-attachment: fixed;
+}
+</style>
+</head>
+<body>
+
+<h1>The background-attachment Property</h1>
+
+<p>The background-attachment property specifies whether the background image should scroll or be fixed (will not scroll with the rest of the page).</p>
+
+<p><strong>Tip:</strong> If you do not see any scrollbars, try to resize the browser window.</p>
+
+<p>The background-image is fixed. Try to scroll down the page.</p>
+<p>The background-image is fixed. Try to scroll down the page.</p>
+<p>The background-image is fixed. Try to scroll down the page.</p>
+<p>The background-image is fixed. Try to scroll down the page.</p>
+<p>The background-image is fixed. Try to scroll down the page.</p>
+<p>The background-image is fixed. Try to scroll down the page.</p>
+<p>The background-image is fixed. Try to scroll down the page.</p>
+<p>The background-image is fixed. Try to scroll down the page.</p>
+<p>The background-image is fixed. Try to scroll down the page.</p>
+<p>The background-image is fixed. Try to scroll down the page.</p>
+<p>The background-image is fixed. Try to scroll down the page.</p>
+<p>The background-image is fixed. Try to scroll down the page.</p>
+<p>The background-image is fixed. Try to scroll down the page.</p>
+<p>The background-image is fixed. Try to scroll down the page.</p>
+<p>The background-image is fixed. Try to scroll down the page.</p>
+<p>The background-image is fixed. Try to scroll down the page.</p>
+<p>The background-image is fixed. Try to scroll down the page.</p>
+<p>The background-image is fixed. Try to scroll down the page.</p>
+
+
+</body>
+</html>
+```
+<hr/>
+#### 指定背景圖像應與頁面的其餘部分一起滾動
+```css
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+body {
+  background-image: url("img_tree.png");
+  background-repeat: no-repeat;
+  background-position: right top;
+  margin-right: 200px;
+  background-attachment: scroll;
+}
+</style>
+</head>
+<body>
+
+<h1>The background-attachment Property</h1>
+
+<p>The background-attachment property specifies whether the background image should scroll or be fixed (will not scroll with the rest of the page).</p>
+
+<p><strong>Tip:</strong> If you do not see any scrollbars, try to resize the browser window.</p>
+
+<p>The background-image scrolls. Try to scroll down the page.</p>
+<p>The background-image scrolls. Try to scroll down the page.</p>
+<p>The background-image scrolls. Try to scroll down the page.</p>
+<p>The background-image scrolls. Try to scroll down the page.</p>
+<p>The background-image scrolls. Try to scroll down the page.</p>
+<p>The background-image scrolls. Try to scroll down the page.</p>
+<p>The background-image scrolls. Try to scroll down the page.</p>
+<p>The background-image scrolls. Try to scroll down the page.</p>
+<p>The background-image scrolls. Try to scroll down the page.</p>
+<p>The background-image scrolls. Try to scroll down the page.</p>
+<p>The background-image scrolls. Try to scroll down the page.</p>
+<p>The background-image scrolls. Try to scroll down the page.</p>
+<p>The background-image scrolls. Try to scroll down the page.</p>
+<p>The background-image scrolls. Try to scroll down the page.</p>
+<p>The background-image scrolls. Try to scroll down the page.</p>
+<p>The background-image scrolls. Try to scroll down the page.</p>
+<p>The background-image scrolls. Try to scroll down the page.</p>
+<p>The background-image scrolls. Try to scroll down the page.</p>
+<p>The background-image scrolls. Try to scroll down the page.</p>
+<p>The background-image scrolls. Try to scroll down the page.</p>
+<p>The background-image scrolls. Try to scroll down the page.</p>
+
+</body>
+</html>
+```
 
 
 
