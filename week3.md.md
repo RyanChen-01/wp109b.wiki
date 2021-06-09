@@ -541,7 +541,7 @@ body {
 </html>
 ```
 
-### 邊框
+### 邊框 border
 
 #### 基礎
 <pre>
@@ -627,5 +627,95 @@ p.mix {border-style: dotted dashed solid double;}
 邊框樣式：虛線；
 所有四個邊框都是虛線
 
+#### 圓角邊框
 
+```css
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+p.normal {
+  border: 2px solid red;
+}
 
+p.round1 {
+  border: 2px solid red;
+  border-radius: 5px;
+}
+
+p.round2 {
+  border: 2px solid red;
+  border-radius: 8px;
+}
+
+p.round3 {
+  border: 2px solid red;
+  border-radius: 12px;
+}
+</style>
+</head>
+<body>
+
+<h2>The border-radius Property</h2>
+<p>This property is used to add rounded borders to an element:</p>
+
+<p class="normal">Normal border</p>
+<p class="round1">Round border</p>
+<p class="round2">Rounder border</p>
+<p class="round3">Roundest border</p>
+
+</body>
+</html>
+```
+
+### 邊距 margin
+#### 基礎原理類似於border，但其元素在border之外
+```css
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+div {
+  margin: 70px;
+  border: 2px solid #4CAF50;
+}
+</style>
+</head>
+<body>
+
+<h2>CSS Margins</h2>
+<div>This element has a margin of 70px.</div>
+
+</body>
+</html>
+```
+<hr/>
+
+#### margin collapse
+元素的頂部和底部邊距有時會折疊為一個邊距，該邊距等於兩個邊距中最大的一個。
+
+這不會發生在左右邊距上！只有頂部和底部邊距！
+```css
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+h1 {
+  margin: 0 0 50px 0;
+}
+
+h2 {
+  margin: 20px 0 0 0;
+}
+</style>
+</head>
+<body>
+
+<p>In this example the h1 element has a bottom margin of 50px and the h2 element has a top margin of 20px. So, the vertical margin between h1 and h2 should have been 70px (50px + 20px). However, due to margin collapse, the actual margin ends up being 50px.</p>
+
+<h1>Heading 1</h1>
+<h2>Heading 2</h2>
+
+</body>
+</html>
+```
