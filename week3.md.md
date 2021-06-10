@@ -958,6 +958,60 @@ a:active {
 </html>
 ```
 
+### 顯示 display
+#### 指定是否/如何顯示元素(指改變元素的顯示方式)
+每個 HTML 元素都有一個默認顯示值，具體取決於它是什麼類型的元素。大多數元素的默認顯示值為blockor inline。
+
+#### 塊級元素
+##### 塊級元素總是從新行開始並佔據可用的整個寬度（盡可能向左和向右伸展）。
+<pre>
+<div>
+<h1> - <h6>
+<p>
+<形式>
+<標題>
+<頁腳>
+<部分>
+</pre>
+
+#### 內聯元素
+##### 內聯元素不會從新行開始，只會佔用必要的寬度
+##### 元素類別
+<pre>
+<跨度>
+<a>
+<圖片>
+</pre>
+
+#### 顯示:無 none
+##### display: none;通常與 JavaScript 一起使用來隱藏和顯示元素，而無需刪除和重新創建它們
+
+#### 覆蓋默認顯示值
+##### 每個元素都有一個默認的顯示值。但是，可以覆蓋它。將內聯元素更改為塊元素，反之亦然。
+```css
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+li {
+  display: inline;
+}
+</style>
+</head>
+<body>
+
+<p>Display a list of links as a horizontal menu:</p>
+
+<ul>
+  <li><a href="/html/default.asp" target="_blank">HTML</a></li>
+  <li><a href="/css/default.asp" target="_blank">CSS</a></li>
+  <li><a href="/js/default.asp" target="_blank">JavaScript</a></li>
+</ul>
+
+</body>
+</html>
+```
+
 
 
 
