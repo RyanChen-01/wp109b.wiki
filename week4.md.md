@@ -607,6 +607,7 @@ q:lang(no) {
 </body>
 </html>
 ```
+
 ### 偽元素 pseudo element
 #### 用法
 為元素的第一個字母或行設置樣式
@@ -618,6 +619,7 @@ selector::pseudo-element {
 }
 ```
 <hr/>
+
 ```css
 <!DOCTYPE html>
 <html>
