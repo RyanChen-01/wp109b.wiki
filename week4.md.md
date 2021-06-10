@@ -607,7 +607,97 @@ q:lang(no) {
 </body>
 </html>
 ```
+### 偽元素 pseudo element
+#### 用法
+為元素的第一個字母或行設置樣式
+在元素內容之前或之後插入內容
+#### 句法
+```css
+selector::pseudo-element {
+  property: value;
+}
+```
+<hr/>
+```css
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+p.intro::first-letter {
+  color: #ff0000;
+  font-size: 200%;
+}  
+</style>
+</head>
+<body>
 
+<p class="intro">This is an introduction.</p>
+<p>This is a paragraph with some text. A bit more text even.</p>
+
+</body>
+</html>
+```
+
+### 透明度 opacity
+```css
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+img:hover {
+  opacity: 0.5;
+}
+</style>
+</head>
+<body>
+
+<h1>Image Transparency</h1>
+<p>The opacity property is often used together with the :hover selector to change the opacity on mouse-over:</p>
+<img src="img_forest.jpg" alt="Forest" width="170" height="100">
+<img src="img_mountains.jpg" alt="Mountains" width="170" height="100">
+<img src="img_5terre.jpg" alt="Italy" width="170" height="100">
+
+</body>
+</html>
+```
+<hr/>
+
+#### 透明框中的文本
+```css
+<!DOCTYPE html>
+<html>
+<head>
+<style>
+div.background {
+  background: url(klematis.jpg) repeat;
+  border: 2px solid black;
+}
+
+div.transbox {
+  margin: 30px;
+  background-color: #ffffff;
+  border: 1px solid black;
+  opacity: 0.6;
+}
+
+div.transbox p {
+  margin: 5%;
+  font-weight: bold;
+  color: #000000;
+}
+</style>
+</head>
+<body>
+
+<div class="background">
+  <div class="transbox">
+    <p>This is some text that is placed in the transparent box.</p>
+  </div>
+</div>
+
+</body>
+</html>
+```
 
 
 
