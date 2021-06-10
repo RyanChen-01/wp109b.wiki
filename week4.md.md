@@ -1,9 +1,11 @@
 # 第四周筆記
 ## 溢出 overflow
+<pre>
 visible- 默認。溢出不會被剪裁。內容呈現在元素框外
 hidden - 溢出被剪裁，其餘內容將不可見
 scroll - 裁剪溢出，並添加滾動條以查看其餘內容
 auto- 與 類似scroll，但僅在必要時添加滾動條
+</pre>
 ### visible
 ```css
 <!DOCTYPE html>
@@ -114,8 +116,10 @@ div {
 <hr/>
 
 ### 溢出-x 和溢出-y
+<pre>
 overflow-x指定如何處理內容的左/右邊緣。
 overflow-y指定如何處理內容的頂部/底部邊緣。
+</pre>
 ```css
 <!DOCTYPE html>
 <html>
