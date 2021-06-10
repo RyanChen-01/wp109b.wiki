@@ -524,7 +524,7 @@ div:hover p {
 <hr/>
 
 ### first-child 偽類
- 匹配第一個 <p> 元素
+#### 匹配第一個 p 元素
 ```css
 <!DOCTYPE html>
 <html>
@@ -545,7 +545,7 @@ p:first-child {
 ```
 <hr/>
 
- 匹配所有 <p> 元素中的第一個 <i> 元素
+#### 匹配所有 p 元素中的第一個 i 元素
 ```css
 <!DOCTYPE html>
 <html>
@@ -566,7 +566,7 @@ p i:first-child {
 ```
 <hr/>
 
- 匹配所有第一個子 <p> 元素中的所有 <i> 元素
+#### 匹配所有第一個子 p 元素中的所有 i 元素
 ```css
 <!DOCTYPE html>
 <html>
