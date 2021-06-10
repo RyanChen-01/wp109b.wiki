@@ -495,7 +495,7 @@ a:active {
 
 <hr/>
 ### 簡單的工具提示懸停
-#### 將鼠標懸停在 <div> 元素上以顯示 <p> 元素
+ 將鼠標懸停在 <div> 元素上以顯示 <p> 元素
 ```css
 <!DOCTYPE html>
 <html>
@@ -524,7 +524,7 @@ div:hover p {
 <hr/>
 
 ### first-child 偽類
-#### 匹配第一個 <p> 元素
+ 匹配第一個 <p> 元素
 ```css
 <!DOCTYPE html>
 <html>
@@ -545,7 +545,7 @@ p:first-child {
 ```
 <hr/>
 
-#### 匹配所有 <p> 元素中的第一個 <i> 元素
+ 匹配所有 <p> 元素中的第一個 <i> 元素
 ```css
 <!DOCTYPE html>
 <html>
@@ -566,7 +566,7 @@ p i:first-child {
 ```
 <hr/>
 
-#### 匹配所有第一個子 <p> 元素中的所有 <i> 元素
+ 匹配所有第一個子 <p> 元素中的所有 <i> 元素
 ```css
 <!DOCTYPE html>
 <html>
