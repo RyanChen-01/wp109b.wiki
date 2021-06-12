@@ -9,9 +9,7 @@
 2.屬性 src
 3.從電腦相對路徑中選擇檔案開啟
 ex:
-```html
-<img src="..\img\a.jpg">
-```
+img src="..\img\a.jpg"
 
 ..\代表<b>上一層</b>
 
