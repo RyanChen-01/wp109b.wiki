@@ -1,3 +1,4 @@
+<pre>
 deno
 語法:
 deno run + 檔名
@@ -8,3 +9,4 @@ for用法:
 取元素用of
 push用法:
 在元素後面加新元素
+</pre>
